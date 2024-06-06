@@ -1,0 +1,405 @@
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.SAMOS_NIGHT:TEST!
+INFO:PIPELINE.SAMOS_NIGHT:TEST!
+DEBUG:PIPELINE.SAMOS_NIGHT:starting with a clean processing directory for goodman_test_products
+INFO:PIPELINE.SAMOS_NIGHT:How does logging work lol
+DEBUG:root:keywords in setter before pruning: ['naxis', 'date', 'slit', 'date-obs', 'obstype', 'object', 'exptime', 'obsra', 'obsdec', 'grating', 'cam_targ', 'grt_targ', 'filter', 'filter2', 'gain', 'rdnoise', 'ccdsum', 'wavmode'].
+DEBUG:root:keywords after pruning ['obstype', 'gain', 'exptime', 'obsdec', 'grt_targ', 'obsra', 'rdnoise', 'object', 'date-obs', 'filter', 'ccdsum', 'filter2', 'naxis', 'slit', 'cam_targ', 'grating', 'date', 'wavmode'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.SAMOS_NIGHT:the pipeline is sorting your data buckets
+INFO:PIPELINE.SAMOS_NIGHT:Organizing data for this configuration: Gain: 1.48, Noise: 3.89, ccdsum: 2 2
+INFO:numexpr.utils:Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+INFO:numexpr.utils:NumExpr defaulting to 8 threads.
+INFO:PIPELINE.DataBucket:added flat bucket                           file  naxis        date           slit  \
+16  psg_190426_203417_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+17  psg_190426_203432_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+18  psg_190426_203447_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+19  psg_190426_203502_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+20  psg_190426_203517_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+21  psg_190426_203532_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+22  psg_190426_203547_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+23  psg_190426_203602_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+24  psg_190426_203617_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+25  psg_190426_203632_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+26  psg_190426_203647_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+27  psg_190426_203702_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+28  psg_190426_203717_fri.fits      2  2019-04-26  1.5_LONG_SLIT   
+
+                   date-obs obstype object  exptime         obsra  \
+16  2019-04-26T20:34:17.826    FLAT   FLAT      5.0  17:43:49.282   
+17  2019-04-26T20:34:32.818    FLAT   FLAT      5.0  17:43:49.282   
+18  2019-04-26T20:34:47.838    FLAT   FLAT      5.0  17:43:49.282   
+19  2019-04-26T20:35:02.837    FLAT   FLAT      5.0  17:43:49.282   
+20  2019-04-26T20:35:17.833    FLAT   FLAT      5.0  17:43:49.282   
+21  2019-04-26T20:35:32.829    FLAT   FLAT      5.0  17:43:49.282   
+22  2019-04-26T20:35:47.826    FLAT   FLAT      5.0  17:43:49.282   
+23  2019-04-26T20:36:02.821    FLAT   FLAT      5.0  17:43:49.282   
+24  2019-04-26T20:36:17.814    FLAT   FLAT      5.0  17:43:49.282   
+25  2019-04-26T20:36:32.812    FLAT   FLAT      5.0  17:43:49.282   
+26  2019-04-26T20:36:47.806    FLAT   FLAT      5.0  17:43:49.282   
+27  2019-04-26T20:37:02.809    FLAT   FLAT      5.0  17:43:49.282   
+28  2019-04-26T20:37:17.799    FLAT   FLAT      5.0  17:43:49.282   
+
+           obsdec  ... cam_targ  grt_targ       filter      filter2  gain  \
+16  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+17  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+18  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+19  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+20  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+21  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+22  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+23  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+24  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+25  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+26  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+27  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+28  -39:08:25.951  ...     25.2      12.6  <NO FILTER>  <NO FILTER>  1.48   
+
+    rdnoise  ccdsum wavmode       radeg      decdeg  
+16     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+17     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+18     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+19     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+20     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+21     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+22     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+23     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+24     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+25     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+26     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+27     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+28     3.89     2 2  930_M2  265.96 deg  -39.14 deg  
+
+[13 rows x 21 columns]
+INFO:PIPELINE.SAMOS_NIGHT:Found valid data, appending to data container list
+DEBUG:root:keywords in setter before pruning: ['naxis', 'date', 'slit', 'date-obs', 'obstype', 'object', 'exptime', 'obsra', 'obsdec', 'grating', 'cam_targ', 'grt_targ', 'filter', 'filter2', 'gain', 'rdnoise', 'ccdsum', 'wavmode'].
+DEBUG:root:keywords after pruning ['obstype', 'gain', 'exptime', 'obsdec', 'grt_targ', 'obsra', 'rdnoise', 'object', 'date-obs', 'filter', 'ccdsum', 'filter2', 'naxis', 'slit', 'cam_targ', 'grating', 'date', 'wavmode'].
+DEBUG:root:should be building new table...
+DEBUG:PIPELINE.ImageProcessor:Processing ccd images.
+WARNING:PIPELINE.SAMOS_mods:Determining trim section. Assuming you have only one kind of data in this folder
+INFO:PIPELINE.ImageProcessor:trimsec: [26:2055,1:948],
+ osec: None
+INFO:PIPELINE.SAMOS_mods:Creating master bias
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202339_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202349_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202359_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202409_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202419_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202429_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202439_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202449_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202459_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190425_202509_zri.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to master_bias_2x2_R3d89_G1d48.fits
+INFO:PIPELINE.SAMOS_mods:Created master bias: master_bias_2x2_R3d89_G1d48.fits
+INFO:PIPELINE.ImageProcessor:Time to create master bias 3.7
+WARNING:PIPELINE.SAMOS_mods:Determining trim section. Assuming you have only one kind of data in this folder
+INFO:PIPELINE.ImageProcessor:trimsec: [26:2055,1:948],
+ osec: None
+DEBUG:PIPELINE.SAMOS_mods:Found 4691.253 Angstrom as central wavelength
+INFO:PIPELINE.SAMOS_mods:Creating Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203417_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203432_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203447_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203502_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203517_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203532_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203547_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203602_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203617_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203632_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203647_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203702_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/goodman_spec_pipeline/goodman_redcam_single_slit_2019-04-26/raw_data/psg_190426_203717_fri.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Created Master Flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.ImageProcessor:Time to create master flat 5.8
+INFO:PIPELINE.ImageProcessor:Master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+WARNING:PIPELINE.SAMOS_mods:Determining trim section. Assuming you have only one kind of data in this folder
+INFO:PIPELINE.ImageProcessor:trimsec: [26:2055,1:948],
+ osec: None
+DEBUG:PIPELINE.ImageProcessor:Process Data Group
+INFO:PIPELINE.ImageProcessor:Processing Science Target: WDJ1743-3908
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_190426_091323_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (948, 2071).
+New CCD data shape is (948, 2030)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_190426_091323_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:1 object images
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: WDJ1743-3908
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_190426_092425_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (948, 2071).
+New CCD data shape is (948, 2030)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_190426_092425_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:2 object images
+INFO:PIPELINE.ImageProcessor:Combining 2 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_WDJ1743-3908_930_1.5_01.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: WDJ1743-3908
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_190426_093450_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (948, 2071).
+New CCD data shape is (948, 2030)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_190426_093450_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_WDJ1743-3908_930_1.5_02.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: WDJ1743-3908
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_190426_094500_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (948, 2071).
+New CCD data shape is (948, 2030)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_190426_094500_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:4 object images
+INFO:PIPELINE.ImageProcessor:Combining 4 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_WDJ1743-3908_930_1.5_03.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: WDJ1743-3908
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_190426_202527_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (948, 2071).
+New CCD data shape is (948, 2030)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_190426_202527_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_190426_202527_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:4 object images
+INFO:PIPELINE.ImageProcessor:Combining 4 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_WDJ1743-3908_930_1.5_04.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: WDJ1743-3908
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_190426_202850_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (948, 2071).
+New CCD data shape is (948, 2030)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_190426_202850_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: goodman_test_products/master_flat_930Custom_4691nm_1.5.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_930Custom_4691nm_1.5.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_190426_202850_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:4 object images
+INFO:PIPELINE.ImageProcessor:Combining 4 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_WDJ1743-3908_930_1.5_05.fits
+INFO:PIPELINE.ImageProcessor:Combining 2 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_Cu_930_1.5_01.fits
+INFO:PIPELINE.ImageProcessor:Time to process spectroscopy science 20.0
+DEBUG:PIPELINE.SAMOS_mods:Skipping cross section for column 1926.  Did not get expected num. slits.
+DEBUG:PIPELINE.SAMOS_mods:Uneven number of peaks in cross dispersion direction.  Check that image is properly trimmed.
+DEBUG:PIPELINE.SAMOS_mods:Skipping cross dispersion procedure at column 2000 for now.
+DEBUG:PIPELINE.SAMOS_mods:Skipping cross section for column 2000.  Did not find any slits.
+DEBUG:PIPELINE.SlitBuckets2:Working on slit cutouts.
+DEBUG:PIPELINE.SlitBuckets2:making slitmask directory goodman_test_products/1.5_LONG_SLIT
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: WDJ1743-3908
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_Cu_930_1.5_01.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: Cu
+DEBUG:PIPELINE.SAMOS_mods:New Order:  8
+INFO:PIPELINE.SAMOS_mods:Searching matching reference lamp
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_930M2_CuHeAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P001=72.972417, GSP_A001=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P002=107.029576, GSP_A002=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P004=167.055836, GSP_A004=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P006=230.091832, GSP_A006=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P016=691.178952, GSP_A016=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P018=806.058933, GSP_A018=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P020=818.845120, GSP_A020=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P021=827.997259, GSP_A021=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P023=847.999900, GSP_A023=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P024=854.984044, GSP_A024=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P031=1013.930913, GSP_A031=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P035=1104.135094, GSP_A035=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P039=1152.989690, GSP_A039=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P041=1188.398656, GSP_A041=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P046=1301.837003, GSP_A046=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P047=1306.622255, GSP_A047=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P062=1597.772444, GSP_A062=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P069=1878.798371, GSP_A069=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P071=1918.931031, GSP_A071=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P072=1925.071670, GSP_A072=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P074=1995.950496, GSP_A074=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P077=2172.996084, GSP_A077=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P082=2331.911991, GSP_A082=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P085=2590.864572, GSP_A085=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P091=2785.879014, GSP_A091=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P095=3034.244756, GSP_A095=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P098=3155.898099, GSP_A098=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P101=3255.178614, GSP_A101=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P102=3281.780552, GSP_A102=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P104=3298.000000, GSP_A104=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P106=3387.635188, GSP_A106=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P107=3393.727023, GSP_A107=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P108=3425.012316, GSP_A108=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P109=3502.029624, GSP_A109=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P110=3885.991857, GSP_A110=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P111=3913.873042, GSP_A111=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P112=3959.182756, GSP_A112=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P113=3988.050184, GSP_A113=0.000000
+DEBUG:PIPELINE.SAMOS_mods:File: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.SAMOS_mods:Ignoring keywords: GSP_P114=4002.064552, GSP_A114=0.000000
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_930M2_CuHeAr.fits
+DEBUG:PIPELINE.Spectroscopy.wcs:"Binning" model
+DEBUG:PIPELINE.SAMOS_mods:New Order:  8
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 2030
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 50
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 40.600
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -3.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -3.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -8.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -7.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -9.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -5.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 56.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 56.000 is too far from -10.000
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -6.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -6.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -2.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -4.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -2.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -1.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -6.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -5.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -7.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -4.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -1.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -6.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -1.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -4.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -7.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -2.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 21.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 21.000 is too far from -10.000
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -5.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -8.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -5.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -8.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -3.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -2.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -1.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -2.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs -1.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -10.0 vs 0.0
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.771
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_Cu_930_1.5_01_ws_1.fits for science file ftz_combined_WDJ1743-3908_930_1.5_05.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_Cu_930_1.5_01_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_WDJ1743-3908_930_1.5_05_ws_1.fits using reference lamp wftz_combined_Cu_930_1.5_01_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_WDJ1743-3908_930_1.5_05_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_WDJ1743-3908_930_1.5_05_ws_1.png file DPI=300
