@@ -1,5 +1,6 @@
 from astropy import visualization as aviz
-from astropy.nddata.utils import block_reduce, Cutout2D
+from astropy.nddata.utils import Cutout2D
+from astropy.nddata import block_reduce
 from matplotlib import pyplot as plt
 
 

@@ -664,11 +664,8 @@ class WavelengthCalibration:
                         '{:s}\n{:s}'.format(object_name, grating)
 
             fig, ax1 = plt.subplots(1)
-            fig.canvas.set_window_title(ccd.header['GSP_FNAM'])
-            # ax1 = fig.add_subplot(111)
-
-            #mng = plt.get_current_fig_manager()
-            #mng.frame.showMaximized()
+            fig.canvas.manager.set_window_title(ccd.header['GSP_FNAM'])
+            
 
             ax1.set_title(fig_title)
             ax1.set_xlabel('Wavelength (Angstrom)')
@@ -699,18 +696,19 @@ class WavelengthCalibration:
                               'DPI=300'.format(plot_name))
 
             if plots or plot_results:  # pragma: no cover
-                manager = plt.get_current_fig_manager()
-                if plt.get_backend() == u'GTK3Agg':
-                    manager.window.maximize()
-                elif plt.get_backend() == u'Qt5Agg':
-                    manager.window.showMaximized()
+                pass
+                # manager = plt.get_current_fig_manager()
+                # if plt.get_backend() == u'GTK3Agg':
+                #     manager.window.maximize()
+                # elif plt.get_backend() == u'Qt5Agg':
+                #     manager.window.showMaximized()
 
-                if plots:
-                    plt.show()
-                elif plot_results:
-                    plt.draw()
-                    plt.pause(2)
-                    plt.ioff()
+                # if plots:
+                #     plt.show()
+                # elif plot_results:
+                #     plt.draw()
+                #     plt.pause(2)
+                #     plt.ioff()
 
         return save_file_name
 

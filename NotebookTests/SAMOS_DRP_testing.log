@@ -9174,3 +9174,1759 @@ WARNING:PIPELINE.SAMOSHelpers:WARNING: could not write this bucket step to file 
 WARNING:PIPELINE.SAMOSHelpers:WARNING: could not write this bucket step to file processed/wavecal_july19.txt
 WARNING:PIPELINE.SAMOSHelpers:WARNING: could not write this bucket step to file processed/wavecal_july19.txt
 WARNING:PIPELINE.SAMOSHelpers:WARNING: could not write this bucket step to file processed/wavecal_july19.txt
+INFO:PIPELINE.SAMOS_NIGHT:TEST!
+INFO:PIPELINE.SAMOS_NIGHT:TEST!
+DEBUG:PIPELINE.SAMOS_NIGHT:Creating new processing directory for processed_goodman_20240616
+INFO:PIPELINE.SAMOS_NIGHT:How does logging work lol
+DEBUG:root:keywords in setter before pruning: ['naxis', 'date', 'slit', 'date-obs', 'obstype', 'object', 'exptime', 'obsra', 'obsdec', 'grating', 'cam_targ', 'grt_targ', 'filter', 'filter2', 'gain', 'rdnoise', 'ccdsum', 'wavmode'].
+DEBUG:root:keywords after pruning ['cam_targ', 'grating', 'rdnoise', 'naxis', 'grt_targ', 'object', 'filter2', 'ccdsum', 'obsra', 'slit', 'obsdec', 'date', 'date-obs', 'filter', 'obstype', 'wavmode', 'gain', 'exptime'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.SAMOS_NIGHT:the pipeline is sorting your data buckets
+INFO:PIPELINE.SAMOS_NIGHT:Organizing data for this configuration: Gain: 2.06, Noise: 3.99, ccdsum: 1 1
+INFO:PIPELINE.DataBucket:added flat bucket                          file  naxis        date                 slit  \
+0  psg_140319_210352_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+1  psg_140319_210620_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+2  psg_140319_210744_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+3  psg_140319_210907_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+4  psg_140319_211031_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+5  psg_140319_211154_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+6  psg_140319_211318_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+7  psg_140319_211442_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+8  psg_140319_211605_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+9  psg_140319_211729_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+
+                  date-obs obstype object  exptime         obsra  \
+0  2014-03-19T21:03:52.430    FLAT  qflat      2.0  04:13:24.164   
+1  2014-03-19T21:06:20.720    FLAT  qflat      2.0  04:13:24.164   
+2  2014-03-19T21:07:44.260    FLAT  qflat      2.0  04:13:24.164   
+3  2014-03-19T21:09:07.800    FLAT  qflat      2.0  04:13:24.164   
+4  2014-03-19T21:10:31.350    FLAT  qflat      2.0  04:13:24.164   
+5  2014-03-19T21:11:54.890    FLAT  qflat      2.0  04:13:24.164   
+6  2014-03-19T21:13:18.510    FLAT  qflat      2.0  04:13:24.164   
+7  2014-03-19T21:14:42.320    FLAT  qflat      2.0  04:13:24.164   
+8  2014-03-19T21:16:05.840    FLAT  qflat      2.0  04:13:24.164   
+9  2014-03-19T21:17:29.430    FLAT  qflat      2.0  04:13:24.164   
+
+          obsdec  ... cam_targ  grt_targ       filter filter2  gain  rdnoise  \
+0  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+1  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+2  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+3  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+4  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+5  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+6  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+7  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+8  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+9  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+
+   ccdsum wavmode      radeg      decdeg  
+0     1 1  400_M2  63.35 deg  -30.23 deg  
+1     1 1  400_M2  63.35 deg  -30.23 deg  
+2     1 1  400_M2  63.35 deg  -30.23 deg  
+3     1 1  400_M2  63.35 deg  -30.23 deg  
+4     1 1  400_M2  63.35 deg  -30.23 deg  
+5     1 1  400_M2  63.35 deg  -30.23 deg  
+6     1 1  400_M2  63.35 deg  -30.23 deg  
+7     1 1  400_M2  63.35 deg  -30.23 deg  
+8     1 1  400_M2  63.35 deg  -30.23 deg  
+9     1 1  400_M2  63.35 deg  -30.23 deg  
+
+[10 rows x 21 columns]
+INFO:PIPELINE.SAMOS_NIGHT:Found valid data, appending to data container list
+INFO:PIPELINE.SAMOS_NIGHT:TEST!
+DEBUG:PIPELINE.SAMOS_NIGHT:starting with a clean processing directory for processed_goodman_20240616
+INFO:PIPELINE.SAMOS_NIGHT:How does logging work lol
+DEBUG:root:keywords in setter before pruning: ['naxis', 'date', 'slit', 'date-obs', 'obstype', 'object', 'exptime', 'obsra', 'obsdec', 'grating', 'cam_targ', 'grt_targ', 'filter', 'filter2', 'gain', 'rdnoise', 'ccdsum', 'wavmode'].
+DEBUG:root:keywords after pruning ['cam_targ', 'grating', 'rdnoise', 'naxis', 'grt_targ', 'object', 'filter2', 'ccdsum', 'obsra', 'slit', 'obsdec', 'date', 'date-obs', 'filter', 'obstype', 'wavmode', 'gain', 'exptime'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.SAMOS_NIGHT:the pipeline is sorting your data buckets
+INFO:PIPELINE.SAMOS_NIGHT:Organizing data for this configuration: Gain: 2.06, Noise: 3.99, ccdsum: 1 1
+INFO:PIPELINE.DataBucket:added flat bucket                          file  naxis        date                 slit  \
+0  psg_140319_210352_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+1  psg_140319_210620_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+2  psg_140319_210744_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+3  psg_140319_210907_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+4  psg_140319_211031_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+5  psg_140319_211154_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+6  psg_140319_211318_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+7  psg_140319_211442_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+8  psg_140319_211605_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+9  psg_140319_211729_fri.fits      2  2014-03-19  Ori0B1-field2-0000R   
+
+                  date-obs obstype object  exptime         obsra  \
+0  2014-03-19T21:03:52.430    FLAT  qflat      2.0  04:13:24.164   
+1  2014-03-19T21:06:20.720    FLAT  qflat      2.0  04:13:24.164   
+2  2014-03-19T21:07:44.260    FLAT  qflat      2.0  04:13:24.164   
+3  2014-03-19T21:09:07.800    FLAT  qflat      2.0  04:13:24.164   
+4  2014-03-19T21:10:31.350    FLAT  qflat      2.0  04:13:24.164   
+5  2014-03-19T21:11:54.890    FLAT  qflat      2.0  04:13:24.164   
+6  2014-03-19T21:13:18.510    FLAT  qflat      2.0  04:13:24.164   
+7  2014-03-19T21:14:42.320    FLAT  qflat      2.0  04:13:24.164   
+8  2014-03-19T21:16:05.840    FLAT  qflat      2.0  04:13:24.164   
+9  2014-03-19T21:17:29.430    FLAT  qflat      2.0  04:13:24.164   
+
+          obsdec  ... cam_targ  grt_targ       filter filter2  gain  rdnoise  \
+0  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+1  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+2  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+3  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+4  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+5  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+6  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+7  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+8  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+9  -30:13:35.702  ...     16.1       7.5  <NO FILTER>   GG455  2.06     3.99   
+
+   ccdsum wavmode      radeg      decdeg  
+0     1 1  400_M2  63.35 deg  -30.23 deg  
+1     1 1  400_M2  63.35 deg  -30.23 deg  
+2     1 1  400_M2  63.35 deg  -30.23 deg  
+3     1 1  400_M2  63.35 deg  -30.23 deg  
+4     1 1  400_M2  63.35 deg  -30.23 deg  
+5     1 1  400_M2  63.35 deg  -30.23 deg  
+6     1 1  400_M2  63.35 deg  -30.23 deg  
+7     1 1  400_M2  63.35 deg  -30.23 deg  
+8     1 1  400_M2  63.35 deg  -30.23 deg  
+9     1 1  400_M2  63.35 deg  -30.23 deg  
+
+[10 rows x 21 columns]
+INFO:PIPELINE.SAMOS_NIGHT:Found valid data, appending to data container list
+DEBUG:PIPELINE.ImageProcessor:Processing ccd images.
+INFO:PIPELINE.ImageProcessor:trimsec: [30:4110,1:1896],
+ osec: None
+INFO:PIPELINE.SAMOS_mods:Creating master bias
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214444_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214606_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214727_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214849_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215010_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215132_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215253_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215415_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215536_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215658_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215819_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215940_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220102_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220223_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220345_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220506_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220628_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220749_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220911_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_221032_zri.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to master_bias_1x1_R3d99_G2d06.fits
+INFO:PIPELINE.SAMOS_mods:Created master bias: master_bias_1x1_R3d99_G2d06.fits
+INFO:PIPELINE.ImageProcessor:Time to create master bias 29.5
+INFO:PIPELINE.ImageProcessor:trimsec: [30:4110,1:1896],
+ osec: None
+INFO:PIPELINE.SAMOS_mods:Creating Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210352_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210620_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210744_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210907_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211031_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211154_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211318_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211442_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211605_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211729_fri.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Created Master Flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.ImageProcessor:Time to create master flat 16.0
+INFO:PIPELINE.ImageProcessor:Master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.ImageProcessor:trimsec: [30:4110,1:1896],
+ osec: None
+DEBUG:PIPELINE.ImageProcessor:Process Data Group
+INFO:PIPELINE.ImageProcessor:Processing Science Target: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140319_235651_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140319_235651_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:1 object images
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_001436_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_001436_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:2 object images
+INFO:PIPELINE.ImageProcessor:Combining 2 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_01.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_003057_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_003057_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_02.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005007_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005007_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005007_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_03.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005319_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005319_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005319_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_04.fits
+INFO:PIPELINE.ImageProcessor:Combining 2 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_01.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005443_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005443_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005443_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_05.fits
+INFO:PIPELINE.ImageProcessor:Combining 3 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_02.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005607_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005607_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005607_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_06.fits
+INFO:PIPELINE.ImageProcessor:Combining 4 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_03.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005731_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005731_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005731_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_07.fits
+INFO:PIPELINE.ImageProcessor:Combining 5 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_04.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005854_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005854_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005854_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_08.fits
+INFO:PIPELINE.ImageProcessor:Combining 6 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_05.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010018_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010018_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010018_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_09.fits
+INFO:PIPELINE.ImageProcessor:Combining 7 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_06.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010142_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010142_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010142_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_10.fits
+INFO:PIPELINE.ImageProcessor:Combining 8 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_07.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010305_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010305_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010305_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_11.fits
+INFO:PIPELINE.ImageProcessor:Combining 9 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_08.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010429_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010429_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010429_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_12.fits
+INFO:PIPELINE.ImageProcessor:Combining 10 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_09.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010553_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010553_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010553_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_13.fits
+INFO:PIPELINE.ImageProcessor:Combining 11 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_10.fits
+INFO:PIPELINE.ImageProcessor:Time to process spectroscopy science 286.7
+DEBUG:PIPELINE.ImageProcessor:Processing ccd images.
+INFO:PIPELINE.ImageProcessor:trimsec: [30:4110,1:1896],
+ osec: None
+INFO:PIPELINE.SAMOS_mods:Creating master bias
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214444_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214606_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214727_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_214849_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215010_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215132_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215253_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215415_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215536_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215658_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215819_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_215940_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220102_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220223_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220345_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220506_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220628_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220749_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_220911_zri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading bias image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_221032_zri.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to master_bias_1x1_R3d99_G2d06.fits
+INFO:PIPELINE.SAMOS_mods:Created master bias: master_bias_1x1_R3d99_G2d06.fits
+INFO:PIPELINE.ImageProcessor:Time to create master bias 28.9
+INFO:PIPELINE.ImageProcessor:trimsec: [30:4110,1:1896],
+ osec: None
+INFO:PIPELINE.SAMOS_mods:Creating Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210352_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210620_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210744_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_210907_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211031_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211154_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211318_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211442_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211605_fri.fits
+DEBUG:PIPELINE.SAMOS_mods:Loading flat image: /Users/danakoeppe/otherPipelineProjects/GOODMAN_raw_data/psg_140319_211729_fri.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Created Master Flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.ImageProcessor:Time to create master flat 14.4
+INFO:PIPELINE.ImageProcessor:Master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.ImageProcessor:trimsec: [30:4110,1:1896],
+ osec: None
+DEBUG:PIPELINE.ImageProcessor:Process Data Group
+INFO:PIPELINE.ImageProcessor:Processing Science Target: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140319_235651_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140319_235651_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:1 object images
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_001436_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_001436_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:2 object images
+INFO:PIPELINE.ImageProcessor:Combining 2 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_14.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Science Target: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_003057_ori.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Cosmic rays rejected using astroscrappy's lacosmic
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_003057_ori.fits
+DEBUG:PIPELINE.ImageProcessor:Appending OBJECT image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_15.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005007_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005007_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005007_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_16.fits
+ERROR:PIPELINE.ImageProcessor:No COMP images to combine
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005319_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005319_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005319_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_17.fits
+INFO:PIPELINE.ImageProcessor:Combining 2 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_11.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005443_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005443_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005443_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_18.fits
+INFO:PIPELINE.ImageProcessor:Combining 3 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_12.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005607_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005607_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005607_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_19.fits
+INFO:PIPELINE.ImageProcessor:Combining 4 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_13.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005731_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005731_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005731_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_20.fits
+INFO:PIPELINE.ImageProcessor:Combining 5 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_14.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_005854_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_005854_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_005854_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_21.fits
+INFO:PIPELINE.ImageProcessor:Combining 6 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_15.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010018_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010018_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010018_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_22.fits
+INFO:PIPELINE.ImageProcessor:Combining 7 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_16.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010142_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010142_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010142_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_23.fits
+INFO:PIPELINE.ImageProcessor:Combining 8 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_17.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010305_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010305_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010305_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_24.fits
+INFO:PIPELINE.ImageProcessor:Combining 9 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_18.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010429_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010429_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010429_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_25.fits
+INFO:PIPELINE.ImageProcessor:Combining 10 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_19.fits
+INFO:PIPELINE.ImageProcessor:Processing Comparison Lamp: orion field-2
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to zpsg_140320_010553_cri.fits
+INFO:PIPELINE.ImageProcessor:Image has been trimmed according to trimsec.  Old CCD data shape was (1896, 4142).
+New CCD data shape is (1896, 4081)
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection method from input is 'lacosmic'
+INFO:PIPELINE.SAMOS_mods:Changing cosmic ray rejection method from 'lacosmic' to 'none' for comparison lamp. Prefix 'c' will be added anyway.
+DEBUG:PIPELINE.SAMOS_mods:Cosmic ray rejection changed to 'none' for this file: zpsg_140320_010553_cri.fits
+INFO:PIPELINE.ImageProcessor:Attempting to find a suitable Master Flat
+DEBUG:PIPELINE.SAMOS_mods:Flat base name processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Matching master flats found: 1
+DEBUG:PIPELINE.SAMOS_mods:Found suitable master flat: processed_goodman_20240616/master_flat_400m2_GG455_01-2-0000.fits
+DEBUG:PIPELINE.SAMOS_mods:Normalizing flat by simple model
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to norm_master_flat_400m2_GG455_01-2-0000.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftzpsg_140320_010553_cri.fits
+DEBUG:PIPELINE.ImageProcessor:Appending COMP image for combination
+WARNING:PIPELINE.ImageProcessor:Combination of data is experimental.
+INFO:PIPELINE.ImageProcessor:3 object images
+INFO:PIPELINE.ImageProcessor:Combining 3 OBJECT images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.ImageProcessor:Combining 11 COMP images
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.ImageProcessor:Time to process spectroscopy science 287.0
+DEBUG:PIPELINE.SlitBuckets2:Working on slit cutouts.
+DEBUG:PIPELINE.SlitBuckets2:making slitmask directory processed_goodman_20240616/Ori0B1-field2-0000R
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit target
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SlitBuckets2:appending slit comparison lamp
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 15
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 272.067
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 30.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 30.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -269.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -227.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -227.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 254.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 254.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 260.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 260.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -287.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 197.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 197.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 198.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 198.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -136.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -136.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 19.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 19.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -183.66975023126736
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -183.670 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -24.52725250278087
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -24.527 is too far from -281.535
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 0.432
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 240.059
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 255.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 255.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 255.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 263.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 263.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 274.56609679749545
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 274.5717272014631
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 274.5756406723617
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 275.61503131524
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs -757.8466819221968
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -757.847 is too far from 269.533
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 2.239
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 240.059
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 417.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 417.000 is too far from 432.553
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 417.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 417.000 is too far from 432.553
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 417.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 417.000 is too far from 432.553
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 421.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 422.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 428.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 428.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 428.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.56370768560237
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.56820656400714
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.56965845909417
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.57199146281437
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.5757732849488
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.5802966489655
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.5832858499525
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 439.60897594842527
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 439.61496207167147
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.264
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 16
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 255.062
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 207.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 207.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 207.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 87.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 87.000 is too far from 220.527
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 213.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 214.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 215.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 215.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 215.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 226.56787533712895
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 226.5721567378148
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs -808.9248554913295
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -808.925 is too far from 220.527
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.574
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 15
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 272.067
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -126.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -125.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -123.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -3.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -3.000 is too far from -115.514
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -121.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -123.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -122.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -122.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -122.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -120.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -120.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -120.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -119.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -115.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -123.0
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 0.711
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 240.059
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 231.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 231.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 240.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 240.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 239.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 251.56500387697088
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 251.56899862825776
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 251.57094499294772
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 252.5739818341633
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs -56.52621809744778
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -56.526 is too far from 244.530
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs -56.52866565195336
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -56.529 is too far from 244.530
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.946
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+WARNING:PIPELINE.SAMOSHelpers:WARNING: could not write this bucket step to file processed_goodman_20240616/wavecal_july19.txt
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 15
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 272.067
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 30.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 30.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -269.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -227.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -227.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 254.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 254.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 260.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 260.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -287.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 197.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 197.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 198.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 198.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -136.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -136.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 19.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 19.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -183.66975023126736
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -183.670 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -24.52725250278087
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -24.527 is too far from -281.535
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 0.432
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 14
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 291.500
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 218.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 225.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 228.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 237.56858215420175
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs 238.5728689275893
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -797.8977556109726
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -797.898 is too far from 230.528
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 230.5283204324851 vs -795.9358904109589
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -795.936 is too far from 230.528
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.611
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 15
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 272.067
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 30.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 30.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -269.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -227.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -227.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 254.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 254.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 260.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 260.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -287.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 197.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 197.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 198.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 198.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -290.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -136.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -136.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs 19.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 19.000 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -183.66975023126736
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -183.670 is too far from -281.535
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -281.53458655854547 vs -24.52725250278087
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -24.527 is too far from -281.535
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 0.432
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 240.059
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 255.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 255.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 255.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 263.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 263.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 264.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 274.56609679749545
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 274.5717272014631
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 274.5756406723617
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs 275.61503131524
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 269.53311217594273 vs -757.8466819221968
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -757.847 is too far from 269.533
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 2.239
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 240.059
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 417.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 417.000 is too far from 432.553
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 417.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 417.000 is too far from 432.553
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 417.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 417.000 is too far from 432.553
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 421.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 422.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 428.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 428.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 428.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.56370768560237
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.56820656400714
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.56965845909417
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.57199146281437
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.5757732849488
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.5802966489655
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 438.5832858499525
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 439.60897594842527
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 432.5531392062903 vs 439.61496207167147
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.264
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 16
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 255.062
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 207.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 207.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 207.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 87.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value 87.000 is too far from 220.527
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 213.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 214.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 215.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 215.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 215.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 216.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 226.56787533712895
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs 226.5721567378148
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 220.52709178031637 vs -808.9248554913295
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -808.925 is too far from 220.527
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.574
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 15
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 272.067
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -126.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -125.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -123.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -3.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -3.000 is too far from -115.514
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -121.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -123.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -122.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -122.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -122.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -120.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -120.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -120.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -119.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -115.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value -115.51419093254754 vs -123.0
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cleaning pixel to angstrom match to improve wavelength solution
+INFO:PIPELINE.Spectroscopy.wavelength:Re-fitting wavelength solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 0.711
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:PIPELINE.SAMOS_mods:Adding FITS LINEAR wcs keywords to header.
+DEBUG:root:keywords in setter before pruning: *.
+DEBUG:root:keywords after pruning ['*'].
+DEBUG:root:should be building new table...
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Science Target: orion field-2
+INFO:PIPELINE.Spectroscopy.wavelength:Using reference lamp ftz_combined_HgAr_400_01-2-0000_20.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Processing Comparison Lamp: HgAr
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+INFO:PIPELINE.SAMOS_mods:Reference Lamp Found: goodman_comp_400M2_GG455_HgAr.fits
+INFO:PIPELINE.SAMOS_mods:Recovering line information from reference Lamp.
+DEBUG:PIPELINE.Spectroscopy.wavelength:Found reference lamp: goodman_comp_400M2_GG455_HgAr.fits
+DEBUG:PIPELINE.SAMOS_mods:New Order:  17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length 4081
+DEBUG:PIPELINE.Spectroscopy.wavelength:NLines 17
+DEBUG:PIPELINE.Spectroscopy.wavelength:Length / NLines 240.059
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 231.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 231.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 240.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 240.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 239.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 241.0
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 251.56500387697088
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 251.56899862825776
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 251.57094499294772
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs 252.5739818341633
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs -56.52621809744778
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -56.526 is too far from 244.530
+DEBUG:PIPELINE.Spectroscopy.wavelength:Cross correlation value 244.53004054552093 vs -56.52866565195336
+DEBUG:PIPELINE.Spectroscopy.wavelength:Local cross correlation value -56.529 is too far from 244.530
+INFO:PIPELINE.Spectroscopy.wavelength:Creating Wavelength Solution
+INFO:PIPELINE.SAMOS_mods:Wavelength solution RMS Error : 1.946
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated COMP file saved to: wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits for science file ftz_combined_orionfield-2_400_01-2-0000_26.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Wavelength-calibrated OBJECT file saved to: wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits using reference lamp wftz_combined_HgAr_400_01-2-0000_20_ws_1.fits
+INFO:PIPELINE.SAMOS_mods:Saving FITS file to wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.fits
+INFO:PIPELINE.Spectroscopy.wavelength:Saving plots
+INFO:PIPELINE.Spectroscopy.wavelength:Saved plot as wftz_combined_orionfield-2_400_01-2-0000_26_ws_1.png file DPI=300
