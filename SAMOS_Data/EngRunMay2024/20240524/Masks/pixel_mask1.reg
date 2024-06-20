@@ -1,0 +1,9 @@
+# Region file format: DS9 astropy/regions
+global edit=1 width=1 font=Sans Serif fill=0 color=red
+image
+box(782.5,278.5,5.0,73.0,0)
+box(261.5,442.5,5.0,73.0,0)
+box(575.5,509.5,5.0,73.0,0)
+box(574.5,654.5,5.0,73.0,0)
+box(464.5,731.5,5.0,73.0,0)
+box(867.5,907.5,5.0,73.0,0)

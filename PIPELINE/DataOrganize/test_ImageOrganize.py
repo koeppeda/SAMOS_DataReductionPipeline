@@ -1,6 +1,5 @@
 from __future__ import print_function
 import sys
-sys.path.insert(0,"/Users/danakoeppe/allSAMOS/SAMOS_DRP/SAMOS_Draft/SAMOS_DataReductionPipeline/")
 
 import os
 import json
@@ -20,5 +19,6 @@ from pathlib import Path
 from ImageOrganize import ImageOrganize
 
 SAMOS_ROOT = os.getenv("SAMOS_ROOT")
+sys.path.insert(0, SAMOS_ROOT)
 raw_image_path = Path(SAMOS_ROOT, 'SAMOS_Data/')
 print(raw_image_path)
